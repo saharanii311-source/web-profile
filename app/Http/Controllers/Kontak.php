@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use Illuminate\Routing\Controller;
+
+class Kontak extends Controller
+{
+    function index()
+    {
+        return view('kontak');
+        
+    }
+    public function hubungi()
+    {
+        return view('hubungi');
+        
+    }
+}
